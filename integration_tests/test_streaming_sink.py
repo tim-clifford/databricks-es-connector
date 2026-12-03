@@ -36,7 +36,7 @@ ES_AUTH = (dbutils.secrets.get(SCOPE, "username"), dbutils.secrets.get(SCOPE, "p
 # A throwaway Delta source table + a checkpoint dir on a UC Volume, in the same catalog/schema the
 # rest of this workspace's fixtures use. The names are distinct so nothing is shared with any other
 # job in the workspace; both are dropped in cleanup.
-CATALOG = "grp_fde_cyber_sbx_stable_catalog"
+CATALOG = "fde_cyber_sbx_stable_catalog"
 SCHEMA = "es_poc"
 SRC_TABLE = f"{CATALOG}.{SCHEMA}.connector_it_streaming_src"
 CHECKPOINT = f"/Volumes/{CATALOG}/{SCHEMA}/artifacts/checkpoints/connector_it_streaming"
